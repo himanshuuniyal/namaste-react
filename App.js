@@ -16,7 +16,7 @@ const parent = React.createElement("div", {className: "parent"}, [
         React.createElement("h2", {className: "heading"}, "I am a H2 tag")
     ]),
     React.createElement("div", {className: "child2"}, [
-        React.createElement("h1", {className: "heading"}, "I am a H1 tag"), 
+        React.createElement("h1", {className: "heading"}, "I am a H1 tag"),  
         React.createElement("h2", {className: "heading"}, "I am a H2 tag")
     ])
 ]);
